@@ -1,6 +1,6 @@
 
 
-##Show that you have WebStorm installed on your machine
+## Show that you have WebStorm installed on your machine
 
 ## **Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub**
 
