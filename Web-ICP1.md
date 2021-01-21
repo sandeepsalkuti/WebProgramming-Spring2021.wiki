@@ -1,6 +1,7 @@
 
+              **Web Programming ICP!**
 
-## Show that you have WebStorm installed on your machine
+** 1) Show that you have WebStorm installed on your machine**
 
 ## **Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub**
 
