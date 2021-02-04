@@ -49,3 +49,16 @@ In this task we need to create responsive web page where the page should contain
 Below is the working code of html page of task-2
 
 Below is the working code of html page of task-2
+
+Below is the working code of CSS page of task-2
+
+Below is the working code of CSS page of task-2
+
+**Output screenshots:**
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task1-3.JPG)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task1-3.JPG)
+
+
+
