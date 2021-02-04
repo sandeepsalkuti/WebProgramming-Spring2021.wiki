@@ -47,18 +47,33 @@ Below is screen shot of UI page after their exists draw between both players.
 In this task we need to create responsive web page where the page should contain our name, designation, profile image and linking of some of our projects. I have created page with responsiveness by adding some meta tags, media queries etc. Page was designed using bootstrap grid. Page looks near to given mockup and content is changed according to me along with color codes given in hexadecimal is used.
 
 Below is the working code of html page of task-2
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-5.JPG)
 
 Below is the working code of html page of task-2
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-6.JPG)
 
 Below is the working code of CSS page of task-2
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-7.JPG)
 
 Below is the working code of CSS page of task-2
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-8.JPG)
 
 **Output screenshots:**
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task1-3.JPG)
+Task-2 output screenshot after loading page
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-1.JPG)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task1-3.JPG)
+Task-2 output screenshot after loading page
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-2.JPG)
+
+Task-2 output screenshot showing responsiveness of page by minimizing
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-3.JPG)
+
+
+Task-2 output screenshot showing responsiveness of page by minimizing
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP3/Documentation/task2-4.JPG)
 
 
 
