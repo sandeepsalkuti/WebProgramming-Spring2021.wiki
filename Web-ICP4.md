@@ -14,13 +14,13 @@ In this ICP we have gone through object oriented concepts in javascript, basics 
 
 In this task the background image of the div is swaped with the images we hover as well as text is displayed on the screen which is present as alternative text on the image. By using .innerText text is shown and css style selector background image is changed with image hovered. Working code is shown in below screenshot.
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover1.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover3.JPG)
 
 Output of the working code is attached below:
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover2.png)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover1.png)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover3.png)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover2.png)
 
 
 ***
@@ -32,17 +32,17 @@ Output of the working code is attached below:
 
 In this task using github API using fetch method extracted the user entered input namely username and displayed the users profile picture, id, name, followers count etc. at end provided button with clickable so respective github profile is loaded. If no user is matched then error message is displayed on the screen. Below is the working code and html page layout code attached.
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder1.png)
-
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder2.png)
-
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder3.png)
-
-Output of the working code is attached below:
-
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder4.png)
 
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder5.png)
 
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder6.png)
+
+Output of the working code is attached below:
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder1.png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder2.png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder3.png)
 
