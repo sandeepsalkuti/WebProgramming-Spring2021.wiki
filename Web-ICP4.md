@@ -18,9 +18,9 @@ In this task the background image of the div is swaped with the images we hover 
 
 Output of the working code is attached below:
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover2.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover2.png)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover3.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover3.png)
 
 
 ***
@@ -32,17 +32,17 @@ Output of the working code is attached below:
 
 In this task using github API using fetch method extracted the user entered input namely username and displayed the users profile picture, id, name, followers count etc. at end provided button with clickable so respective github profile is loaded. If no user is matched then error message is displayed on the screen. Below is the working code and html page layout code attached.
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder1.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder1.png)
 
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder2.png)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder3.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder3.png)
 
 Output of the working code is attached below:
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder4.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder4.png)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder5.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder5.png)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder6.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder6.png)
 
