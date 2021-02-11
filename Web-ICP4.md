@@ -14,11 +14,11 @@ In this ICP we have gone through object oriented concepts in javascript, basics 
 
 In this task the background image of the div is swaped with the images we hover as well as text is displayed on the screen which is present as alternative text on the image. By using .innerText text is shown and css style selector background image is changed with image hovered. Working code is shown in below screenshot.
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover3.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover3.png)
 
 Output of the working code is attached below:
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover1.png)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover1.JPG)
 
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/hover2.png)
 
