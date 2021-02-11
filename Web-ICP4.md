@@ -34,7 +34,7 @@ In this task using github API using fetch method extracted the user entered inpu
 
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder1.JPG)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder2.JPG)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder2.png)
 
 ![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP4/Documentation/gitfinder3.JPG)
 
