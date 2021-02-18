@@ -12,11 +12,16 @@ In this task we can add all todo's to the list. Once added we can edit, delete t
 
 Task-1 working code of html file screenshot is attached below
 
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/todo1.png)
+
 Task-1 working code of css file screenshot is attached below
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/todo2.png)
 
 Task-1 working code of ts file screenshot is attached below
 
-Output sample is attached below.
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/todo3.png)
+
 
 ***
 
@@ -28,8 +33,22 @@ In this task by entering the date the count down timer will calculate the curren
 
 Task-2 working code of html file screenshot is attached below
 
-Task-2 working code of html file screenshot is attached below
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/timer1.png)
 
 Task-2 working code of html file screenshot is attached below
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/timer2.png)
+
+Task-2 working code of html file screenshot is attached below
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/timer3.png)
 
 Output sample is attached below.
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/output.png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/output2.png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/output3.png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP5/Documentation/output4.png)
