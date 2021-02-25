@@ -16,13 +16,28 @@ In this task I have used two API's namely Foursquare API for getting location of
 **Working Code:**
 
 1)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/code1.png)
+
 2)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/code2.png)
+
 3)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/code3.png)
+
 4)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/code4.png)
+
 
 **Output Screenshots:**
 
 1)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/ouput1.png)
+
 2)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/output2.png)
+
 3)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/output3.png)
+
 4)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/ICP6/Documentation/output4.png)
