@@ -1,4 +1,4 @@
-**# Web Programming ICP7**
+**#Web Programming ICP7**
 
 ***
 
@@ -9,6 +9,8 @@
 **In the use case, implement update and delete functionality (user should able to update the book details and delete the book from the database)**
 
 Initially given code is used and connected cloud mongodb server.Then I have added update and delete functionality to existing application. Using the id of created object I am performing further operations. Upon each function message is displayed with success. Similarly in the database the action is updated. Below is the screenshots of working code.
+
+
 
 
 Below are screenshots of outputs.
