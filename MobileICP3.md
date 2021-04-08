@@ -15,4 +15,10 @@ Task was to create Earthquake Application with below requirements:
 
 ***
 
+In this ICP we are creating a earthquake mobile application which shows ten list view of items that is list of recent earthquakes happening around the world. There are certain magnitudes ranging 1-10 for certain range of magnitudes different colors are given and inside the list it displays the earthquake and location where it happened as well as date and time. Once user clicks on the item it navigates to USGS page where complete details about the earthquake will be present like interactive map, time range, magnitude range, search radius etc.
+
+***
+
 **Output Screenshots:**
+
+Below are the screenshots attached of working code and output images.
