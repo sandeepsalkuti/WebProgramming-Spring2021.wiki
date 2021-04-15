@@ -44,11 +44,17 @@ Solution: Used google maps api key to display users current location and marker 
 
 **Output Screenshots:**
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/1.png)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/6.jpg)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/1.png)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/7.jpg)
 
-![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/1.png)
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/8.jpg)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/9.jpg)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/10.jpg)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP4/Documentation/11.jpg)
 
 
 
