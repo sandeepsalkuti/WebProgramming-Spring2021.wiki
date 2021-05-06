@@ -24,4 +24,26 @@ Both Calendar date pick and Event calendar actions are done in one application. 
 
 **Working code:**
 
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(105).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(106).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(107).png)
+
 **Outputs:**
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(108).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(109).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(110).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(111).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(112).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(113).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(114).png)
+
+![](https://github.com/sandeepsalkuti/WebProgramming-Spring2021/blob/master/Mobile_ICP7/Documentation/Screenshot%20(115).png)
